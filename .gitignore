@@ -1,0 +1,20 @@
+# Build
+[Bb]in/
+[Oo]bj/
+*.dll
+*.pdb
+*.exe
+
+# User-specific
+*.user
+*.suo
+*.csproj.user
+
+# Logs
+*.log
+Logs/
+
+# IDE
+.vs/
+*.sln
+*.sln.docstates
